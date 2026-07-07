@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>แลกโค้ดไข่เป็ด</title>
+</head>
+<body style="text-align:center; font-family:sans-serif; margin-top:100px;">
+  
+  <h2>🎁 แลกโค้ดไข่เป็ด</h2>
+  
+  <input type="text" id="code" placeholder="ใส่โค้ด">
+  <br><br>
+  <button onclick="redeem()">แลกแต้ม</button>
+
+  <p id="result"></p>
+
+<script>
+function redeem(){
+  let code = document.getElementById("code").value;
+
+  if(code === "EGG10"){
+    document.getElementById("result").innerText = "✅ ได้ส่วนลด 10%";
+  } else {
+    document.getElementById("result").innerText = "❌ โค้ดไม่ถูกต้อง";
+  }
+}
+</script>
+
+</body>
+</html>
